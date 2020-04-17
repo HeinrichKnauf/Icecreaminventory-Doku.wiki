@@ -1,3 +1,9 @@
+Es gibt zwei USB-Kartenleser vom Typ SCM SCL011
+
+* "Alter" Kartenleser (optisch Neutral), angeschlossen am "Alten" Raspi
+
+* "Neuer" Kartenleser (Aufdruck "CosmosDirect")
+
 An einem PC lassen sich beide Kartenleser betreiben, auch unter Linux. Für den "Neuen" Kartenleser ist eine spezielle Treibersoftware nötig, die archiviert vorgehalten wird. Sie liegt unter
 icecreamsoftware-backend-master/SCL011. Die Software muss von dort mit Administratorrechten in den /usr/lib
 Verzeichnisbaum kopiert werden.
