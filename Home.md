@@ -26,10 +26,15 @@ Es werden zwei weitere Kartenleser hinzukommen, die PCSClite kompatibel sind und
 Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem
 Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. 
 
-Mehr zur Kartenleser-Software gibt es [hier](Kartenlseer-Software)
+Mehr zur Kartenleser-Software gibt es [hier](Kartenleser-Software)
 ## Über die Software
 
 Die Icecreaminventory-Software besteht aus zwei Komponenten:
 
-* Icecreaminventory-Backend
-* Icecreaminventory-Frontend
+* [Icecreaminventory-Backend](Icecreaminventory-Backend)
+* [Icecreaminventory-Frontend](Icecreaminventory-Frontend)
+
+Für die Installation gibt es folgende Anleitungen:
+
+* [Anleitung Softwareinstallation Raspi](Softwareinstallation-Raspi)
+* [Anleitung Softwareinstallation Entwicklungssystem](Softwareinstallation-Develop)
