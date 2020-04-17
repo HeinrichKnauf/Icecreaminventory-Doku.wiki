@@ -1,0 +1,30 @@
+# Welcome to the Icecreaminventory-Doku wiki!
+
+## Über die Hardware
+
+### Raspberry Pi
+
+Das Icecreaminventory läuft auf Raspberry Pi
+
+"Altes" Raspi, Produktivgerät, Raspi 3 B v.2, ausgestattet mit LCD-Touchscreen
+
+"Neues" Raspi, Staging-Gerät, Raspi 3 B+
+
+###Kartenleser
+
+Es gibt zwei USB-Kartenleser vom Typ SCM SCL011
+
+"Alter" Kartenleser (optisch Neutral), angeschlossen am "Alten" Raspi
+
+"Neuer" Kartenleser (Aufdruck "CosmosDirect")
+
+Die Geräte sind technisch nicht identisch (unterschiedliche Firmware). Für den neuen Kartenleser gibt 
+es z.zT. keine Treibersoftware, die einen Betrieb an einem Raspi erlaubt.
+
+Es werden zwei weitere Kartenleser hinzukommen, die PCSClite kompatibel sind und auf Ihre Tauglichkeit am Raspi getestet werden. Sie stehen dann als Reserve zur Verfügung.
+
+Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem
+Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. 
+
+
+## Über die Software
