@@ -1,4 +1,4 @@
-# Welcome to the Icecreaminventory-Doku wiki!
+# Welcome to the Icecreaminventory wiki!
 
 ## Über die Hardware
 
@@ -24,12 +24,11 @@ es z.zT. keine Treibersoftware, die einen Betrieb an einem Raspi erlaubt.
 Es werden zwei weitere Kartenleser hinzukommen, die PCSClite kompatibel sind und auf Ihre Tauglichkeit am Raspi getestet werden. Sie stehen dann als Reserve zur Verfügung.
 
 Mehr zur Kartenleser-Software gibt es [hier](Kartenleser-Software)
-## Über die Software
 
 Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem
 Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. Mehr Infos [hier](RC522)
 
-
+## Über die Software
 
 Die Icecreaminventory-Software besteht aus zwei Komponenten:
 
