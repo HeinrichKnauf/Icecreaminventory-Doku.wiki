@@ -4,7 +4,7 @@ Die Dokumentation geht davon aus, dass auf einem Entwicklungssystem die gesamte 
 
 `~/icecreaminventory-fontend-master/`
 
-Die Installation sowohl der Forntend- als auch der Backend-Software ist [hier](Softwareinstallation-Entwicklungssystem) beschieben.
+Die vollständige Installation der Entwicklungs-, Frontend- und Backend-Software  ist [hier](Softwareinstallation-Entwicklungssystem) beschieben.
 
 ### Frontend auf dem Entwicklungsrechner ausführen
 
