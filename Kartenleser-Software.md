@@ -25,13 +25,9 @@ NC522. Ein PC hat keine SPI-Schnittstelle, sodass sich die Kartenleser dort nich
     Betrieb: `sudo pcscd -d -f`
 
     Auf dem Raspi musss dieser Prozess stets im Hintergrund laufen. Auf dem PC kann er dazu dienen, den 
-    Kartenleser zu testen. Bei Ein- und Ausstecken des Kartenlesers wird folgendes angezeigt (hier am Beispiel des    "neuen" USB-Kartenlesers)
+    Kartenleser zu testen. Bei Ein- und Ausstecken des Kartenlesers sowie beim Erkennen einer Karte wird folgendes angezeigt (hier am Beispiel des "neuen" USB-Kartenlesers)
 
-    `Found Vendor/Product: 04E6/5292 (SCM Microsystems, Inc. SCL011 RFID reader)     `                                             
-
-
-
-    sowie das Erkennen einer Karte.
+    `Found Vendor/Product: 04E6/5292 (SCM Microsystems, Inc. SCL011 RFID reader)`                                             
 
     Weitere benötigte Software:
 
@@ -39,9 +35,9 @@ NC522. Ein PC hat keine SPI-Schnittstelle, sodass sich die Kartenleser dort nich
 
 * Quellen für Treiber und Softwareprojekte
 
-      [https://pcslite.apdu.fr](https://pcslite.apdu.fr)
+    [https://pcslite.apdu.fr](https://pcslite.apdu.fr)
 
-      [https://github.com/OpenSC/OpenSC/wiki](https://github.com/OpenSC/OpenSC/wiki)
+    [https://github.com/OpenSC/OpenSC/wiki](https://github.com/OpenSC/OpenSC/wiki)
 
 
 Beispiele für die RC522-Kartenleser auf der Raspi-SDCard
