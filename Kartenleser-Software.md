@@ -2,45 +2,46 @@ An einem PC lassen sich beide Kartenleser betreiben, auch unter Linux. Für den 
 icecreamsoftware-backend-master/SCL011. Die Software muss von dort mit Administratorrechten in den /usr/lib
 Verzeichnisbaum kopiert werden.
 
-Die Kartenleser können auch über lsusb iddentifiert werden:
+Die Kartenleser können auch über `lsusb` iddentifiert werden:
 
-Bus 001 Device 027: ID 04e6:5293 SCM Microsystems, Inc.  - "Alter" Kartenleser
+`Bus 001 Device 027: ID 04e6:5293 SCM Microsystems, Inc.  - "Alter" Kartenleser`
 
-Bus 001 Device 019: ID 04e6:5292 SCM Microsystems, Inc. SCL011 RFID reader  - "Neuer" Kartensleser
+`Bus 001 Device 019: ID 04e6:5292 SCM Microsystems, Inc. SCL011 RFID reader  - "Neuer" Kartensleser`
 
 
-RC522-Kartenleser
+### RC522-Kartenleser
 
 Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem
 Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. Insgesamt haben wir zwei Kartenleser
 NC522. Ein PC hat keine SPI-Schnittstelle, sodass sich die Kartenleser dort nicht nutzen lassen.
 
 
-Hilfsprogramme für Karten Allgemein
+### Hilfsprogramme für Karten Allgemein
 
-pcscd - PCSC-Dämon
+* pcscd - PCSC-Dämon
 
-Installation: sudo apt get pcscd
+    Installation: `sudo apt get pcscd`
 
-Betrieb: sudo pcscd -d -f
+    Betrieb: `sudo pcscd -d -f`
 
-AUf dem Raspi musss dieser Prozess stets im Hintergrund laufen. Auf dem PC kann er dazu dienen, den 
-Kartenleser zu testen. Ein- und Ausstecken des Kartenlesers
+    Auf dem Raspi musss dieser Prozess stets im Hintergrund laufen. Auf dem PC kann er dazu dienen, den 
+    Kartenleser zu testen. Bei Ein- und Ausstecken des Kartenlesers wird folgendes angezeigt (hier am Beispiel des    "neuen" USB-Kartenlesers)
 
-Found Vendor/Product: 04E6/5292 (SCM Microsystems, Inc. SCL011 RFID reader)                                                  
-
-wird angezeigt (hier am Beispiel des "neuen" USB-Kartenlesers)
-
-sowie das Erkennen einer Karte.
-
-Weitere benötigte Software:
-
-sudo apt install pcsc-tools
+    `Found Vendor/Product: 04E6/5292 (SCM Microsystems, Inc. SCL011 RFID reader)     `                                             
 
 
-Quellen für Treiber und Softwareprojekte
-https://pcslite.apdu.fr
-https://github.com/OpenSC/OpenSC/wiki
+
+    sowie das Erkennen einer Karte.
+
+    Weitere benötigte Software:
+
+* `sudo apt install pcsc-tools`
+
+* Quellen für Treiber und Softwareprojekte
+
+      [https://pcslite.apdu.fr](https://pcslite.apdu.fr)
+
+      [https://github.com/OpenSC/OpenSC/wiki](https://github.com/OpenSC/OpenSC/wiki)
 
 
 Beispiele für die RC522-Kartenleser auf der Raspi-SDCard
