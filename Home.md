@@ -26,7 +26,7 @@ Es werden zwei weitere Kartenleser hinzukommen, die PCSClite kompatibel sind und
 Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem
 Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. 
 
-
+Mehr zur Kartenleser-Software gibt es [hier](Kartenlseer-Software)
 ## Über die Software
 
 Die Icecreaminventory-Software besteht aus zwei Komponenten:
