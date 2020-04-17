@@ -24,7 +24,7 @@ Das Softwarepaket für das Raspi wird auf dem Entwicklungsrechner über die Kons
 
 Danach befinden sich alle Dateien, die für das Raspi benötigt werden, im Untervezeichnis `dist/`.
 
-Diese Dateien werden mit Administratorrechten ins Verzeichnis /root/static/ des Speichermediums (SD-Karte) kopiert, das für das Raspi vorgesehen ist.
+Diese Dateien werden mit Administratorrechten ins Verzeichnis `/root/static/` des Speichermediums (SD-Karte) kopiert, das für das Raspi vorgesehen ist.
 
 Das Icecreaminventory-backend bringt einen Tomcat-Server mit, der diese Website präsentiert.
 
