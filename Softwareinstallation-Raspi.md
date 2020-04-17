@@ -13,11 +13,15 @@ Das gilt für beide Geräte
 Nach dem Neustart des Raspi:
 
 1. Konsole öffnen:
+
 `sudo -i`
+
 `pcscd -f -d`
 
 2. Konsole öffnen
+
 `sudo -i`
+
 `./run.sh`
 
     Auf den 8- und 16-GB Sandisk Speicherkarten steht ggf. ein aktualisiertes Frontend mit neuem Eisauswahldielog zur     Verfügung. Dieses wird anstelle von run.sh gestartet mit:
