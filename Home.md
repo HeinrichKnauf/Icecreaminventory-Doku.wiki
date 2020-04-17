@@ -10,7 +10,7 @@ Das Icecreaminventory läuft auf Raspberry Pi
 
 "Neues" Raspi, Staging-Gerät, Raspi 3 B+
 
-###Kartenleser
+### Kartenleser
 
 Es gibt zwei USB-Kartenleser vom Typ SCM SCL011
 
@@ -28,3 +28,8 @@ Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden.
 
 
 ## Über die Software
+
+Die Icecreaminventory-Software besteht aus zwei Komponenten:
+
+* Icecreaminventory-Backend
+* Icecreaminventory-Frontend
