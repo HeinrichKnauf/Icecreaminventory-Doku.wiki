@@ -26,7 +26,7 @@ Danach befinden sich alle Dateien, die für das Raspi benötigt werden, im Unter
 
 Diese Dateien werden mit Administratorrechten ins Verzeichnis `/root/static/` des Speichermediums (SD-Karte) kopiert, das für das Raspi vorgesehen ist.
 
-Das Icecreaminventory-backend bringt einen Tomcat-Server mit, der diese Website präsentiert.
+Das Icecreaminventory-backend bringt einen Tomcat-Server mit, der diese Website präsentiert. Dadurch ist keine weitere Frontend-Konfiguration oder kein spezieller Softwarestart für das Frontend auf dem Raspi nötig, insbesondere **kein `ng serve`!**
 
 
 
