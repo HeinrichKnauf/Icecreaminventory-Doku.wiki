@@ -46,12 +46,5 @@ NC522. Ein PC hat keine SPI-Schnittstelle, sodass sich die Kartenleser dort nich
     [https://github.com/OpenSC/OpenSC/wiki](https://github.com/OpenSC/OpenSC/wiki)
 
 
-Beispiele für die RC522-Kartenleser auf der Raspi-SDCard
-cd ~/Projekte/rc522mon
-
-[clear &&] make && sudo ./rc522mon -l 3 -d -v
-
-cd ~Projects/rest ./run_card_service.sh
-
 
 
