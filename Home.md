@@ -19,7 +19,7 @@ Es gibt zwei USB-Kartenleser vom Typ SCM SCL011
 "Neuer" Kartenleser (Aufdruck "CosmosDirect")
 
 Die Geräte sind technisch nicht identisch (unterschiedliche Firmware). Für den neuen Kartenleser gibt 
-es z.zT. keine Treibersoftware, die einen Betrieb an einem Raspi erlaubt.
+es z.Zt. keine Treibersoftware, die einen Betrieb an einem Raspi erlaubt.
 
 Es werden zwei weitere Kartenleser hinzukommen, die PCSClite kompatibel sind und auf Ihre Tauglichkeit am Raspi getestet werden. Sie stehen dann als Reserve zur Verfügung.
 
@@ -50,6 +50,6 @@ Zur Qualitätssicherung gehören folgende Maßnahmen:
 
 * Dazu gehört, das zweite Raspi mit einem funktionierenden Kartenlseer auszustatten
 
-* Prozessdokumentation für die Einrichtung von Raspi und Entwicklungsrechnern in dieserWiki
+* Prozessdokumentation für die Einrichtung von Raspi und Entwicklungsrechnern in dieser Wiki
 
-* Anforderung im Bereich Issues in diesem Repository dokumentieren
+* Anforderung im Bereich [Issues](https://github.com/HeinrichKnauf/Icecreaminventory-Doku/issues) in diesem Repository dokumentieren
