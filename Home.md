@@ -28,6 +28,8 @@ Mehr zur Kartenleser-Software gibt es [hier](Kartenleser-Software)
 Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem
 Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. Mehr Infos [hier](RC522)
 
+Hinweise zu den Speicherkarten gibt es [hier](Speicherkarten)
+
 ## Über die Software
 
 Die Icecreaminventory-Software besteht aus zwei Komponenten:
@@ -39,3 +41,15 @@ Für die Installation gibt es folgende Anleitungen:
 
 * [Anleitung Softwareinstallation Raspi](Softwareinstallation-Raspi)
 * [Anleitung Softwareinstallation Entwicklungssystem](Softwareinstallation-Develop)
+
+## Qualitätssicherung
+
+Zur Qualitätssicherung gehören folgende Maßnahmen:
+
+* Das zweite ("neue") Raspberry wird betriebsbereit gemacht, um die Verfügbarkeit des Systems zu gewährleisten
+
+* Dazu gehört, das zweite Raspi mit einem funktionierenden Kartenlseer auszustatten
+
+* Prozessdokumentation für die Einrichtung von Raspi und Entwicklungsrechnern in dieserWiki
+
+* Anforderung im Bereich Issues in diesem Repository dokumentieren
