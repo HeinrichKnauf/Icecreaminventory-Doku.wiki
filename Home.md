@@ -46,9 +46,11 @@ Für die Installation gibt es folgende Anleitungen:
 
 Zur Qualitätssicherung gehören folgende Maßnahmen:
 
+* Regelmäßige [Datenbanksicherung](Datenbanksicherung)
+
 * Das zweite ("neue") Raspberry wird betriebsbereit gemacht, um die Verfügbarkeit des Systems zu gewährleisten
 
-* Dazu gehört, das zweite Raspi mit einem funktionierenden Kartenlseer auszustatten
+* Dazu gehört, das zweite Raspi mit einem funktionierenden Kartenleser auszustatten
 
 * Prozessdokumentation für die Einrichtung von Raspi und Entwicklungsrechnern in dieser Wiki
 
