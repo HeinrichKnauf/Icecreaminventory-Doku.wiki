@@ -1,5 +1,8 @@
 ## Einrichtung der Speicherkarte
 
+Die Einrichtung einer Speicherkarte kann auf zwei Wegen erfolgen:
+
+1. "From Scratch", wobei mit dem Aufspielen des Raspbian auf eine Speicherkarte begonnen wird, diese Speicherkarte im Raspi 
 TODO
 
 ## Icecreamsoftware auf dem Raspi starten
@@ -35,7 +38,7 @@ Nach dem Neustart des Raspi:
 
     Alternativ kann der Browser auch über die Konsole mit `chromium-browser` gestartet werden.
 
-Nach dem Start des Backend-Servers (run.sh) dauert es einige Zeit, bis dass auch der Webserver läuft.
+Nach dem Start des Backend-Servers (run.sh) dauert es einige Zeit, bis dass auch der Webserver läuft. Also nicht die Gedult verlieren, wenn im Browser zunächst nichts kommt.
 
 
 
