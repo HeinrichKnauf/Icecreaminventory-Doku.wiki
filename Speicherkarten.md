@@ -6,4 +6,4 @@ Als "Festplatte" des Raspi dienen SD-Karten. Gegenwärtig (21.4.2020) haben wir 
 
 3. Eine 16 GB "SanDisk Ultra" Karte für das "Neue" Raspi. Mit einer Größe von 16 GB eignet sie sich für die Raspbian-Vollversion "Raspbian Buster with desktop and recommended software"
 
-Die 16 GB Karte im produktiven Raspi hat mutmaßlich einen Defekt und soll bei Gelegenheit ersetzt werden. Von dieser Karte ließ sich (mit dd) keine funktionsfähige Kopie erstellen.
+Die 16 GB Karte (1.) im produktiven Raspi hat mutmaßlich einen Defekt und soll bei Gelegenheit ersetzt werden. Von dieser Karte ließ sich (mit dd) keine funktionsfähige Kopie erstellen.
