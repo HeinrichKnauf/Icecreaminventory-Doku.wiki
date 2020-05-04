@@ -37,12 +37,18 @@ Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenlese
 
 * `sudo apt install pcsc-tools`
 
-* Quellen für Treiber und Softwareprojekte
+* Dokumentation, Anleitungen, Quellen für Treiber und Softwareprojekte
 
     [https://pcslite.apdu.fr](https://pcslite.apdu.fr)
 
     [https://github.com/OpenSC/OpenSC/wiki](https://github.com/OpenSC/OpenSC/wiki)
 
+    [https://ccid.apdu.fr/](https://ccid.apdu.fr/)
 
+    [https://ccid.apdu.fr/ccid/unsupported.html](https://ccid.apdu.fr/ccid/unsupported.html)
+
+    [https://ccid.apdu.fr/ccid/supported.html](https://ccid.apdu.fr/ccid/supported.html)
+
+    [https://ludovicrousseau.blogspot.com/2010/04/pcsc-sample-in-different-languages.html](https://ludovicrousseau.blogspot.com/2010/04/pcsc-sample-in-different-languages.html)
 
 
