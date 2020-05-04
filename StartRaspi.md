@@ -21,7 +21,7 @@ Nach dem Neustart des Raspi:
     `./run.sh`
 
 
-    Auf den 8- und 16-GB Sandisk Speicherkarten steht ggf. ein aktualisiertes Frontend mit neuem Eisauswahldielog zur     Verfügung. Dieses wird anstelle von run.sh gestartet mit:
+    Dadruch wird die "produktive" Version des Icecreaminventory für das jeweilige Gerät/die jeweilige Installation auf der Speicherkarte gestartet. Falls eine "staging" oder "unstable" Version auf der jeweiligen Speicherkarte vorhanden ist, kann diese mit  anstelle von run.sh gestartet werden mitmit:
 
     `./run2.sh`
 
