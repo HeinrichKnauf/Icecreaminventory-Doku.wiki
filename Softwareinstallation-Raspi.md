@@ -99,11 +99,10 @@ gefunden und installiert.
 
 
 
-6. Kopieren der Icecreminventory-Software
+### 6. Kopieren der Icecreminventory-Software
 
 /home/pi: h2.ice.mv.db, h2ice.mv.de, @Isyfact, Desktop
-(?) /home/mieilke: h2.ice.mv.db
-/root: Icecreaminventory*.jar, run*.sh static LCD-Show h2server,properties
+/root: Icecreaminventory*.jar, run*.sh, static, LCD-Show, h2server, properties
 
 
 
