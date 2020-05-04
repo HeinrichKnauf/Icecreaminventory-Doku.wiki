@@ -18,17 +18,21 @@ Es gibt zwei USB-Kartenleser vom Typ SCM SCL011
 
 "Neuer" Kartenleser (Aufdruck "CosmosDirect")
 
-Die Geräte sind technisch nicht identisch (unterschiedliche Firmware). Für den neuen Kartenleser gibt 
-es z.Zt. keine Treibersoftware, die einen Betrieb an einem Raspi erlaubt.
-
-Es werden zwei weitere Kartenleser hinzukommen, die PCSClite kompatibel sind und auf Ihre Tauglichkeit am Raspi getestet werden. Sie stehen dann als Reserve zur Verfügung.
+Die Geräte sind technisch nicht identisch (unterschiedliche Firmware). Seit einer Aktualisierung der Firmware des "Neuen" KartenlFür den neuen Kartenleser sind beide Kartenleser gleichwertig einsetz- und austauschbar.
 
 Mehr zur Kartenleser-Software gibt es [hier](Kartenleser-Software)
 
-Am "Neuen" Raspi ist versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem
-Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. Mehr Infos [hier](RC522)
+Am "Neuen" Raspi war zwischenzeitlich versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. Mehr Infos [hier](RC522)
 
 Hinweise zu den Speicherkarten gibt es [hier](Speicherkarten)
+
+## Betrieb des Gesamtsystems
+
+Hier werden die am häufigsten durchzuführenden Aufgaben beschrieben
+
+[Softwareinstallation, Einrichtung einer SD-Karte](Softwareinstallation-Raspi)
+[Start des Icecreaminventory](StartRaspi)
+[Datensicherung](Datenbanksicherung)
 
 ## Über die Software
 
@@ -48,10 +52,8 @@ Zur Qualitätssicherung gehören folgende Maßnahmen:
 
 * Regelmäßige [Datenbanksicherung](Datenbanksicherung)
 
-* Das zweite ("neue") Raspberry wird betriebsbereit gemacht, um die Verfügbarkeit des Systems zu gewährleisten
-
-* Dazu gehört, das zweite Raspi mit einem funktionierenden Kartenleser auszustatten
-
 * Prozessdokumentation für die Einrichtung von Raspi und Entwicklungsrechnern in dieser Wiki
 
 * Anforderung im Bereich [Issues](https://github.com/HeinrichKnauf/Icecreaminventory-Doku/issues) in diesem Repository dokumentieren
+
+* Verfügbarkeit gewährleistet: Für den Ersatz des Produktivsystems steht jetzt das zweite ("Neue") Raspi funktionsfähig zur Verfügung
