@@ -34,7 +34,7 @@ Hier werden die am häufigsten durchzuführenden Aufgaben beschrieben
 
 * [Datensicherung](Datenbanksicherung)
 
-* [System sauber herunterfahren](System herunterfahren)
+* [System sauber herunterfahren](Systemabschluss)
 
 * Allgemeine Hinweise zu den Speicherkarten gibt es [hier](Speicherkarten)
 
