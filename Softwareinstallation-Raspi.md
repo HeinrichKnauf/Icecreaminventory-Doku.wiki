@@ -4,9 +4,9 @@ Einrichtung einer neuen SD-Karte für das Icecream-Inventory
 
 ## Bevorzugte Methode: Kopieren eines vorgefertigten Image auf eine leere SD Karte
 
-Der Vorteil hierbei iist, dass diese methode sich durchführen lässt, ohne dass das Raspi dazu einen Internetzugang benötigt. Außerdem ist sie am schnellsten. 
+Der Vorteil hierbei ist, dass diese Methode sich durchführen lässt, ohne dass das Raspi dazu einen Internetzugang benötigt. Außerdem ist sie am schnellsten. 
 
-Leider im Moment nochnicht Erfolgreich: Kopieren einer bestehenden Raspi-SD Karte auf eine andere über ein Image. Lesehinweis: raspberry.stackexchange.com, "copy mutliple partitions to one image file"
+Leider im Moment noch nicht erfolgreich: Kopieren einer bestehenden Raspi-SD Karte auf eine andere über ein Image. Lesehinweis: raspberry.stackexchange.com, "copy mutliple partitions to one image file"
 
 ## Nicht empfohlene Methode: Klonen einer Speicherkarte direkt auf dem Raspi
 
@@ -76,14 +76,19 @@ Um die Unterstützung für das Touchscreen-Display auf dem Produktiv-Raspi zu er
 
 ### 4. Starten des Raspi mit der neuen Speicherkarte. Vornehmen der gewünschten Einstellungen. Falls ein Netzwerkzugriff besteht, die Raspbian Software aktualisieren.
 
-Wenn das Raspi das Dateisystem nicht automatisch so konfiguriert, dass das Dateisystem den gesamten Speicherplatz der Karte nutzt (insbesondere die zweite, ext4-Partition), dann in der Raspbi-Shell mit Root-Rechten "raspi-config --exand-rootfs" ausführen. raspi-config kann auch ohne Parameter gestartet werden und läuft dann interaktiv ab.
+Wenn das Raspi das Dateisystem nicht automatisch so konfiguriert, dass das Dateisystem den gesamten Speicherplatz der Karte nutzt (insbesondere die zweite, ext4-Partition), dann in der Raspbi-Shell mit Root-Rechten 
+
+    raspi-config --exand-rootfs 
+
+ausführen. raspi-config kann auch ohne Parameter gestartet werden und läuft dann interaktiv ab.
 
 ### 5. Zusätzliche Software auf dem Raspi einrichten
 
 Nur wenn das kleine Systempaket Raspbian Buster with desktop (OHNE "recommended software") installiert wird, muss das JDK manuell installiert werden - das benötigt Netzzugriff:
 
-   sudo apt update
-   sudo apt install default-jdk
+    sudo apt update
+
+    sudo apt install default-jdk
 
 PCSCD muss auf jeden Fall installiert werden:
 
@@ -93,7 +98,7 @@ Mit Netzzugriff:
 
 Ohne Netzzugriff müssen VORHER die archivierten Dateien für libccid und pcscd (z.B. libccid_1.4.30-1_armhf.deb und pcscd_1.8.24-1_armhf.deb) nach /var/cache/apt/archives kopiert werden. Diese werden dann von
 
-   apt-get install pcscd
+    apt-get install pcscd
 
 gefunden und installiert.
 
