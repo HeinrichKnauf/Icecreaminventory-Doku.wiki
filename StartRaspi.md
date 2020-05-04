@@ -2,9 +2,6 @@
 
 Dieses Verfahren gilt für beide Raspis.
 
-Das Frontend läuft in einem Tomcat-Server, der über das Jar-Paket gestartet wird. Alle Dateien des
-Frontent befinden sich in /root/static. Der Tomcat-Server greift darauf zu.
-Das gilt für beide Geräte
 
 Nach dem Neustart des Raspi:
 
@@ -13,6 +10,8 @@ Nach dem Neustart des Raspi:
     `sudo -i`
 
     `pcscd -f -d`
+
+    Dadurch wird der Prozess gestartet, der den Speicherkartenleser überwacht. Die Optionen -d -f sind optional; durch -f wird der Prozess im Vordergrund gestartet, durch -d werden zusätzliche Debuginformationen ausgegeben.
 
 2. Konsole öffnen
 
@@ -31,7 +30,7 @@ Nach dem Neustart des Raspi:
 
     Alternativ kann der Browser auch über die Konsole mit `chromium-browser` gestartet werden.
 
-Nach dem Start des Backend-Servers (run.sh) dauert es einige Zeit, bis dass auch der Webserver läuft. Also nicht die Gedult verlieren, wenn im Browser zunächst nichts kommt.
+Nach dem Start des Backend-Servers (run.sh) dauert es einige Zeit, bis dass auch der Webserver läuft. Also nicht die Geduld verlieren, wenn im Browser zunächst nichts kommt.
 
 
 
