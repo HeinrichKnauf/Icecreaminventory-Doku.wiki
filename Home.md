@@ -24,8 +24,6 @@ Mehr zur Kartenleser-Software gibt es [hier](Kartenleser-Software)
 
 Am "Neuen" Raspi war zwischenzeitlich versuchsweise an der SPI-Schnittstelle ein RC522-Kartenleser angeschlossen. Mit diesem Kartenleser können unsere Hausausweise gegenwärtig nicht gelesen werden. Mehr Infos [hier](RC522)
 
-Hinweise zu den Speicherkarten gibt es [hier](Speicherkarten)
-
 ## Betrieb des Gesamtsystems
 
 Hier werden die am häufigsten durchzuführenden Aufgaben beschrieben
@@ -35,6 +33,8 @@ Hier werden die am häufigsten durchzuführenden Aufgaben beschrieben
 * [Start des Icecreaminventory](StartRaspi)
 
 * [Datensicherung](Datenbanksicherung)
+
+* Allgemeine Hinweise zu den Speicherkarten gibt es [hier](Speicherkarten)
 
 ## Über die Software
 
