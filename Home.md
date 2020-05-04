@@ -30,11 +30,11 @@ Hinweise zu den Speicherkarten gibt es [hier](Speicherkarten)
 
 Hier werden die am häufigsten durchzuführenden Aufgaben beschrieben
 
-[Softwareinstallation, Einrichtung einer SD-Karte](Softwareinstallation-Raspi)
+* [Softwareinstallation, Einrichtung einer SD-Karte](Softwareinstallation-Raspi)
 
-[Start des Icecreaminventory](StartRaspi)
+* [Start des Icecreaminventory](StartRaspi)
 
-[Datensicherung](Datenbanksicherung)
+* [Datensicherung](Datenbanksicherung)
 
 ## Über die Software
 
