@@ -1,4 +1,4 @@
-## Nachweis über die manuelle Sicherung der Icecreaminventory-Datenbank
+** Nachweis über die manuelle Sicherung der Icecreaminventory-Datenbank
 
 Die Datei /home/pi/h2ice.mv.db wurde von der Raspi-Speicherkarte gesichert:
 
