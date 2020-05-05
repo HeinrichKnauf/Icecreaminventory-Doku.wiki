@@ -65,6 +65,8 @@ Der Name der ZIP-Datei kann variieren!
 
 ### 3. Konfigurieren der Speicherkarte für den Touchscreen am Raspi
 
+Um eine Speicherkarte auf dem Produktiv-Raspi betreiben zu können, ist wegen des Touchscreens eine Anpassung an einer Konfigurationsdatei auf der SD-Karte erforderlich: [Konfiguration für den Touchscreen am Raspi](KonfigurationTouchscreen)
+
 Auf der Speicherkarte (ggf. nach umount/mount) sieht man nach dem Aufspielen des Images zwei Partitionen: boot und rootfs.
 
 Falls man sie nicht sieht:
