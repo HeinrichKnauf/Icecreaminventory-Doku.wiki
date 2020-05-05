@@ -11,40 +11,47 @@ Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschri
 1. Formatieren einer SD-Karte von mind. 8 GB, mit FAT32, über die gesamte Größe
 2. Mit lsblk das Laufwerk lokalisieren (in diesem Beispiel: /dev/sdd)
 
-    NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
-    sda      8:0    0   477G  0 disk 
-    ├─sda1   8:1    0 469.1G  0 part /
-    ├─sda2   8:2    0     1K  0 part 
-    └─sda5   8:5    0   7.9G  0 part [SWAP]
-    ...
-    sdd      8:16   1  14.9G  0 disk 
+        NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+        sda      8:0    0   477G  0 disk 
+        ├─sda1   8:1    0 469.1G  0 part /
+        ├─sda2   8:2    0     1K  0 part 
+        └─sda5   8:5    0   7.9G  0 part [SWAP]
+        ...
+        sdd      8:16   1  14.9G  0 disk 
 
 3. Sicherstellen, dass die Karte nicht gemountet ist (ggf. mit umount, Kontrolle mit lsblk, Mountpoint muss leer sein)
 
 4. Kopieren der Imagedatei (Beispiel: 8GBSDRaspiIcecream-20200504.img) auf die Karte (Beispiel /dev/sdd) mit dd:
 
-    sudo dd if=/home/meinname/meinraspitopf/8GBSDRaspiIcecream-20200504.img of=/dev/sdd bs=4M
+        sudo dd if=/home/meinname/meinraspitopf/8GBSDRaspiIcecream-20200504.img of=/dev/sdd bs=4M
 
     **Obacht!** Das überschreibt das gesamte Laufwerk /dev/sdd ohne weitere Warung oder Abfrage.
 
 5. Mit lsblk prüfen, dass zwei Partitions angelegt wurden.
 
-    NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
-    ...
-    sdd      8:16   1  14.9G  0 disk 
-    ├─sdd1   8:17   1   256M  0 part 
-    └─sdd2   8:18   1   7.2G  0 part 
+        NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+        ...
+        sdd      8:16   1  14.9G  0 disk 
+        ├─sdd1   8:17   1   256M  0 part 
+        └─sdd2   8:18   1   7.2G  0 part 
+
+6. Raspi mit der neuen Speicherkarte starten
+
+     Wenn das Raspi das Dateisystem nicht automatisch so konfiguriert, dass das Dateisystem den gesamten Speicherplatz     der Karte nutzt (insbesondere die zweite, ext4-Partition), dann in der Raspbi-Shell mit Root-Rechten 
+
+        raspi-config --exand-rootfs 
+
+    ausführen. raspi-config kann auch ohne Parameter gestartet werden und läuft dann interaktiv ab (Advanced Options, A1 Expand Filesystem).
+
 
 ### Hinweise zur Erzeugung von Image-Dateien:
 
-Benennungskonvention: 8GBRaspiIcecream-20200504.img
+Benennungskonvention für Image-Dateien: 8GBRaspiIcecream-20200504.img
 
 * 8GB: Das Image passt auf eine SD-Karte mit 8 GB oder mehr Speicherkapazität.
 * Icecream: Das Image enthält die Komplette Icecreaminventory-Software (nicht nur Raspbian)
-* Das Datum des Softwarestands, Format YYYYMMDD
+* 20200504: Das Datum des Softwarestands, Format YYYYMMDD
 
-
-Benennungskonvention für Image-Dateien:
 
 ## Einrichtung einer neuen Speicherkarte mit einem frischen Raspbian System
 
@@ -52,7 +59,7 @@ Bei diesem Vorgehen wird eine leere, mit FAT32 formatierte Speicherkarte mit ein
 
 Voraussetzung: Leere Speicherkarte mit mind. 16 GB (Sonderfall: 8 GB), gesamte Speicherkarte eingerichtet als FAT32.
 
-Alle evtl. vorhandenen Dateienn auf der Karte werden im Zuge der Installation gelöscht.
+Alle evtl. vorhandenen Dateien auf der Karte werden im Zuge der Installation gelöscht.
 
 
 ### 1. Herunterladen des Raspbian Image als ZIP-Datei hier:
