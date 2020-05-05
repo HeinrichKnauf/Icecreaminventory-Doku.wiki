@@ -10,14 +10,30 @@ Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschri
 
 1. Formatieren einer SD-Karte von mind. 8 GB, mit FAT32, über die gesamte Größe
 2. Mit lsblk das Laufwerk lokalisieren (in diesem Beispiel: /dev/sdd)
-3. Sicherstellen, dass die Karte nicht gemountet ist (ggf. mit umount, Kontrolle mit lsblk, Moutnpoint muss leer sein)
+
+    NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+    sda      8:0    0   477G  0 disk 
+    ├─sda1   8:1    0 469.1G  0 part /
+    ├─sda2   8:2    0     1K  0 part 
+    └─sda5   8:5    0   7.9G  0 part [SWAP]
+    ...
+    sdd      8:16   1  14.9G  0 disk 
+
+3. Sicherstellen, dass die Karte nicht gemountet ist (ggf. mit umount, Kontrolle mit lsblk, Mountpoint muss leer sein)
+
 4. Kopieren der Imagedatei (Beispiel: 8GBSDRaspiIcecream-20200504.img) auf die Karte (Beispiel /dev/sdd) mit dd:
 
     sudo dd if=/home/meinname/meinraspitopf/8GBSDRaspiIcecream-20200504.img of=/dev/sdd bs=4M
 
  ** Obacht! Das überschreibt das gesamte Laufwerk /dev/sdd ohne weitere Warung oder Abfrage **
 
-5. Mit lsblk 
+5. Mit lsblk prüfen, dass zwei Partitions angelegt wurden.
+
+    NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+    ...
+    sdd      8:16   1  14.9G  0 disk 
+    ├─sdd1   8:17   1   256M  0 part 
+    └─sdd2   8:18   1   7.2G  0 part 
 
 ### Hinweise zur Erzeugung von Image-Dateien:
 
@@ -32,21 +48,11 @@ Benennungskonvention für Image-Dateien:
 
 ## Einrichtung einer neuen Speicherkarte mit einem frischen Raspbian System
 
-Bei diesem Vorgehen wird eine leere, mit FAT32 formatierte Speicherkarte mit einem Raspbian Systemimage bespielt. Weitere Komponenten werden im Verlauf dazukopiert. Das Verfahren lässt sich mit und ohne Internetzugriff des Raspi durchführen. Wo sich dadurch Abweichungen ergeben, sind diese beschrieben.
-
-Wenn **kein** Internetzugriff auf dem Raspi bestehen, ist folgendes wichtig:
-
-* Man muss auf das Aktualisieren des Raspbian-Systems beim erstmaligen Start verzichten
-* Man muss eine Speicherkarte mit min. 16 GB verwenden, um Platz für das "Raspbian Buster with desktop and recommended software" zu haben. Dieses enthält das vorinstallierte JDK, das benötigt wird, aber ohne Netz nicht nachinstalliert werden kann.
-* Die Dateien für libccid und pcscd (z.B. libccid_1.4.30-1_armhf.deb und pcscd_1.8.24-1_armhf.deb) müssen vor deren Installation auf dem Raspi aus einem Archiv nach /var/cache/apt/archives kopiert werden. Auf dem Raspi werden diese dann von apt-get install pcscd gefunden und installiert.
-* Wie kommt man an diese Pakete: Über eiin Raspi mit Netzzugriff! Herunterladen mit sudo apt-get -d install pcscd. Für libccid und pcscd landet je eine Datei in /etc/apt/archives, die gesichert und archiviert werden kann.
-
+Bei diesem Vorgehen wird eine leere, mit FAT32 formatierte Speicherkarte mit einem Raspbian Systemimage bespielt. Weitere Komponenten werden im Verlauf dazukopiert. Das Raspi benötigt Internetzugriff, da im VerlaufSoftware aktualisiert und weitere Pakete hinzukopiert werden.
 
 Voraussetzung: Leere Speicherkarte mit mind. 16 GB (Sonderfall: 8 GB), gesamte Speicherkarte eingerichtet als FAT32.
 
 Alle evtl. vorhandenen Dateienn auf der Karte werden im Zuge der Installation gelöscht.
-
-Vorbemerkung: Benötigt das Raspi-Netzwerk-Zugriff?
 
 
 ### 1. Herunterladen des Raspbian Image als ZIP-Datei hier:
@@ -55,11 +61,11 @@ https://www.raspberrypi.org/downloads/raspbian
 
 Für Speicherkarten mit mind. 16 GB das Raspbian Buster with desktop and recommended software
 
-Für Speicherkarten mit 8 GB das Raspbian Buster with desktop (OHNE "recommended software"). Dieses Image (und damit 8 GB Karten) nur verwenden, wenn das Raspi Netzwerkzugriff hat, denn hier muss manuell das JDK nebst abhängiger Pakete nachinstalliert werden - geht nur mit Netzwerkzugriff.
+Für Speicherkarten mit 8 GB das Raspbian Buster with desktop (OHNE "recommended software"). 
 
 ### 2. Kopieren des Raspbian Image auf die Speicherkarte
 
-    unzip -p ~/Downloads/2020-02-13-raspbian-buster-full.zip | sudo dd of=/dev/sdd
+    unzip -p ~/Downloads/2020-02-13-raspbian-buster-full.zip | sudo dd of=/dev/sdd bs=4M 
 
 Der Name der ZIP-Datei kann variieren!
 
@@ -95,22 +101,13 @@ Nur wenn das kleine Systempaket Raspbian Buster with desktop (OHNE "recommended 
 
 PCSCD muss auf jeden Fall installiert werden:
 
-Mit Netzzugriff:
-
     sudo apt install pcscd
-
-Ohne Netzzugriff müssen VORHER die archivierten Dateien für libccid und pcscd (z.B. libccid_1.4.30-1_armhf.deb und pcscd_1.8.24-1_armhf.deb) nach /var/cache/apt/archives kopiert werden. Diese werden dann von
-
-    apt-get install pcscd
-
-gefunden und installiert.
-
 
 
 ### 6. Kopieren der Icecreminventory-Software
 
-/home/pi: h2.ice.mv.db, h2ice.mv.de, @Isyfact, Desktop
-/root: Icecreaminventory*.jar, run*.sh, static, LCD-Show, h2server, properties
+/home/pi: h2.ice.mv.db, h2ice.mv.de, Desktop
+/root: Icecreaminventory*.jar, run*.sh, static, LCD-Show, h2server
 
 
 
