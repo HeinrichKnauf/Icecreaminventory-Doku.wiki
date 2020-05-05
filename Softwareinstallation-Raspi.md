@@ -4,16 +4,31 @@ Einrichtung einer neuen SD-Karte für das Icecream-Inventory
 
 ## Bevorzugte Methode: Kopieren eines vorgefertigten Image auf eine leere SD Karte
 
-Der Vorteil hierbei ist, dass diese Methode sich durchführen lässt, ohne dass das Raspi dazu einen Internetzugang benötigt. Außerdem ist sie am schnellsten. 
+Der Vorteil hierbei ist, dass diese Methode sich durchführen lässt, ohne dass das Raspi dazu einen Internetzugang benötigt. Außerdem ist sie am schnellsten. Das Raspi benötigt keinen Inernenzugang. Es erhält in einem Schritt eine funktionierende und vollständige Installation.
 
-Leider im Moment noch nicht erfolgreich: Kopieren einer bestehenden Raspi-SD Karte auf eine andere über ein Image. Lesehinweis: raspberry.stackexchange.com, "copy mutliple partitions to one image file"
+Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschrieben!
 
-## Nicht empfohlene Methode: Klonen einer Speicherkarte direkt auf dem Raspi
+1. Formatieren einer SD-Karte von mind. 8 GB, mit FAT32, über die gesamte Größe
+2. Mit lsblk das Laufwerk lokalisieren (in diesem Beispiel: /dev/sdd)
+3. Sicherstellen, dass die Karte nicht gemountet ist (ggf. mit umount, Kontrolle mit lsblk, Moutnpoint muss leer sein)
+4. Kopieren der Imagedatei (Beispiel: 8GBSDRaspiIcecream-20200504.img) auf die Karte (Beispiel /dev/sdd) mit dd:
 
-Das funktioniert zwar, deckt aber die Anforderung nicht ab: 
+    sudo dd if=/home/meinname/meinraspitopf/8GBSDRaspiIcecream-20200504.img of=/dev/sdd bs=4M
 
-Anschließen eines externen Kartenlesers an einen freien USB-Anschluss, Einlegen einer FAT32-formatierten SD-Karte. Identifizieren des Quelllaufwerks (typisch mmcblk01) und des Ziellaufwerks (typisch sda). Verwendung des "SD Card Copier" Programms über das Raspberry Menü. Es können auch Karten unterschiedlicher Größe verwendet werden. Auf eine 8BG-SD-Karte kann aber nur von einer 8GB-Karte kopiert werden. Alle evtl. vorhandenen Dateienn auf der Karte werden im Zuge der Installation gelöscht.
+ ** Obacht! Das überschreibt das gesamte Laufwerk /dev/sdd ohne weitere Warung oder Abfrage **
 
+5. Mit lsblk 
+
+### Hinweise zur Erzeugung von Image-Dateien:
+
+Benennungskonvention: 8GBRaspiIcecream-20200504.img
+
+* 8GB: Das Image passt auf eine SD-Karte mit 8 GB oder mehr Speicherkapazität.
+* Icecream: Das Image enthält die Komplette Icecreaminventory-Software (nicht nur Raspbian)
+* Das Datum des Softwarestands, Format YYYYMMDD
+
+
+Benennungskonvention für Image-Dateien:
 
 ## Einrichtung einer neuen Speicherkarte mit einem frischen Raspbian System
 
@@ -109,5 +124,12 @@ gefunden und installiert.
 /home/pi: h2.ice.mv.db, h2ice.mv.de, @Isyfact, Desktop
 /root: Icecreaminventory*.jar, run*.sh, static, LCD-Show, h2server, properties
 
+
+
+## Nicht empfohlene Methode: Klonen einer Speicherkarte direkt auf dem Raspi
+
+Das funktioniert zwar, deckt aber die Anforderung nicht ab: 
+
+Anschließen eines externen Kartenlesers an einen freien USB-Anschluss, Einlegen einer FAT32-formatierten SD-Karte. Identifizieren des Quelllaufwerks (typisch mmcblk01) und des Ziellaufwerks (typisch sda). Verwendung des "SD Card Copier" Programms über das Raspberry Menü. Es können auch Karten unterschiedlicher Größe verwendet werden. Auf eine 8BG-SD-Karte kann aber nur von einer 8GB-Karte kopiert werden. Alle evtl. vorhandenen Dateienn auf der Karte werden im Zuge der Installation gelöscht.
 
 
