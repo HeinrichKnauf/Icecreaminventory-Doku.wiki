@@ -63,10 +63,6 @@ Für Speicherkarten mit 8 GB das Raspbian Buster with desktop (OHNE "recommended
 
 Der Name der ZIP-Datei kann variieren!
 
-### 3. Konfigurieren der Speicherkarte für den Touchscreen am Raspi
-
-Um eine Speicherkarte auf dem Produktiv-Raspi betreiben zu können, ist wegen des Touchscreens eine Anpassung an einer Konfigurationsdatei auf der SD-Karte erforderlich: [Konfiguration für den Touchscreen am Raspi](KonfigurationTouchscreen)
-
 Auf der Speicherkarte (ggf. nach umount/mount) sieht man nach dem Aufspielen des Images zwei Partitionen: boot und rootfs.
 
 Falls man sie nicht sieht:
@@ -75,20 +71,10 @@ Falls man sie nicht sieht:
 * Wenn das Raspi regulär hochfährt (Bildschirmausgabe OK?) können jetzt bereits die Schritte zur Konfiguration gem. ->Punkt 4 und ->Punkt 5 vorgenommen werden)
 * Raspbian regulär herunterfahren, Karte wieder entnehmen.
 
-Um die Unterstützung für das Touchscreen-Display auf dem Produktiv-Raspi zu erhalten: In der boot-Partition die Datei config.txt mit Administratorrechten editieren. Dabei werden folgende Einstellungen eingefügt:
+### 3. Konfigurieren der Speicherkarte für den Touchscreen am Raspi
 
-    hdmi_force_hotplug=1
-    enable_uart=1
-    dtparam=audio=on
-    max_usb_current=1
-    hdmi_force_hotplug=1
-    config_hdmi_boost=7
-    hdmi_group=2
-    hdmi_mode=1
-    hdmi_mode=87
-    hdmi_drive=1
-    display_rotate=0
-    hdmi_cvt 1024 600 60 6 0 0 0
+Um eine Speicherkarte auf dem Produktiv-Raspi betreiben zu können, ist wegen des Touchscreens eine Anpassung an einer Konfigurationsdatei auf der SD-Karte erforderlich: [Konfiguration für den Touchscreen am Raspi](KonfigurationTouchscreen)
+
 
 
 ### 4. Starten des Raspi mit der neuen Speicherkarte. Vornehmen der gewünschten Einstellungen. Falls ein Netzwerkzugriff besteht, die Raspbian Software aktualisieren.
