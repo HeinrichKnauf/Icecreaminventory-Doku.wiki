@@ -25,7 +25,7 @@ Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschri
 
     sudo dd if=/home/meinname/meinraspitopf/8GBSDRaspiIcecream-20200504.img of=/dev/sdd bs=4M
 
- ** Obacht! Das überschreibt das gesamte Laufwerk /dev/sdd ohne weitere Warung oder Abfrage **
+    **Obacht!** Das überschreibt das gesamte Laufwerk /dev/sdd ohne weitere Warung oder Abfrage.
 
 5. Mit lsblk prüfen, dass zwei Partitions angelegt wurden.
 
