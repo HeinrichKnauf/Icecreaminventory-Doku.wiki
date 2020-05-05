@@ -2,7 +2,7 @@
 
 Aktuell (21.4.2020) kann die Sicherung nur manuell erfolgen. Gesichert wird die Datei /home/pi/h2ice.mv.db
 
-Zur Sicherung wird das Raspi heruntergefahren, die Speicherkarte entnommen, und Datei /home/pi/h2ice.mv.db auf einen Linuxrechner kopiert = gesichert. Danach das Raspi und die Eiscremesoftware [neu starten](https://github.com/HeinrichKnauf/Icecreaminventory-Doku/wiki/Softwareinstallation-Raspi#icecreamsoftware-auf-dem-raspi-starten)
+Zur Sicherung wird das Raspi heruntergefahren, die Speicherkarte entnommen, und Datei /home/pi/h2ice.mv.db auf einen Linuxrechner kopiert = gesichert. Danach das Raspi und die Eiscremesoftware [neu starten](StartRaspi)
 
 Bitte bei jeder durchgeführten Sicherung den [Nachweis über manuelle Sicherungen](NachweisManuelleSicherung) führen.
 
