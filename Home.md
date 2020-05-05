@@ -18,7 +18,7 @@ Es gibt zwei USB-Kartenleser vom Typ SCM SCL011
 
 "Neuer" Kartenleser (Aufdruck "CosmosDirect")
 
-Die Geräte sind technisch nicht identisch (unterschiedliche Firmware). Seit einer Aktualisierung der Firmware des "Neuen" Kartenlesers sind beide Kartenleser gleichwertig einsetz- und austauschbar.
+Die Geräte waren zunächst technisch nicht identisch (unterschiedliche Firmware). Seit einer Aktualisierung der Firmware des "Neuen" Kartenlesers sind beide Kartenleser gleichwertig einsetz- und austauschbar.
 
 Mehr zur Kartenleser-Software gibt es [hier](Kartenleser-Software)
 
