@@ -1,4 +1,10 @@
-Um die Unterstützung für das Touchscreen-Display auf dem Produktiv-Raspi zu erhalten: In der boot-Partition die Datei config.txt mit Administratorrechten editieren. Dabei werden folgende Einstellungen eingefügt:
+Um die Unterstützung für das Touchscreen-Display auf dem Produktiv-Raspi zu erhalten, muss die Datei config.txt in der boot-Partition editiert werden.
+
+Dafür steht ein Script zur Verfügung, dass im incecreaminventory-backend Repository gepflegt wird. Es wird mit Administorrechten ausgeführt:
+
+    sudo ./RaspiTourchscreenConfigTxt.sh <PfadUndNameDerConfigTxtDate>
+
+Dadurch werden in der Datei foglende Einstellungen eingefügt:
 
     hdmi_force_hotplug=1
     enable_uart=1
@@ -12,3 +18,5 @@ Um die Unterstützung für das Touchscreen-Display auf dem Produktiv-Raspi zu er
     hdmi_drive=1
     display_rotate=0
     hdmi_cvt 1024 600 60 6 0 0 0
+
+Die Ursprüngliche config.txt Datei bleibt als config.txt.orig erhalten.
