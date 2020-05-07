@@ -20,7 +20,7 @@ Nach dem Neustart des Raspi:
     `./run.sh`
 
 
-    Dadruch wird die "produktive" Version des Icecreaminventory für das jeweilige Gerät/die jeweilige Installation auf der Speicherkarte gestartet. Falls eine "staging" oder "unstable" Version auf der jeweiligen Speicherkarte vorhanden ist, kann diese mit  anstelle von run.sh gestartet werden mitmit:
+    Dadurch wird die "produktive" Version des Icecreaminventory für das jeweilige Gerät/die jeweilige Installation auf der Speicherkarte gestartet. Falls eine "staging" oder "unstable" Version auf der jeweiligen Speicherkarte vorhanden ist, kann diese mit  anstelle von run.sh gestartet werden mitmit:
 
     `./run2.sh`
 
