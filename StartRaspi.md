@@ -32,5 +32,10 @@ Nach dem Neustart des Raspi:
 
 Nach dem Start des Backend-Servers (run.sh) dauert es einige Zeit, bis dass auch der Webserver läuft. Also nicht die Geduld verlieren, wenn im Browser zunächst nichts kommt.
 
+4. Kiosk Mode - F11
+
+    Mit F11 den Chromium in den Vollbildmodus versetzenn.
+
+
 
 
