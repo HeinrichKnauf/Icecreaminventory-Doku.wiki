@@ -48,7 +48,7 @@ Die Icecreaminventory-Software besteht aus zwei Komponenten:
 Für die Installation gibt es folgende Anleitungen:
 
 * [Anleitung Softwareinstallation Raspi](Softwareinstallation-Raspi)
-* [Anleitung Softwareinstallation Entwicklungssystem](Softwareinstallation-Develop)
+* [Anleitung Softwareinstallation Entwicklungssystem](Softwareinstallation Entwicklungssystem)
 
 ## Qualitätssicherung
 
