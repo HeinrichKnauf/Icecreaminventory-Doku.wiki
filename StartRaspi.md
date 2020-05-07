@@ -30,7 +30,7 @@ Nach dem Neustart des Raspi:
 
     Alternativ kann der Browser auch über die Konsole mit `chromium-browser` gestartet werden.
 
-Nach dem Start des Backend-Servers (run.sh) dauert es einige Zeit, bis dass auch der Webserver läuft. Also nicht die Geduld verlieren, wenn im Browser zunächst nichts kommt.
+    Nach dem Start des Backend-Servers (run.sh) dauert es einige Zeit, bis dass auch der Webserver läuft. Also nicht die Geduld verlieren, wenn im Browser zunächst nichts kommt.
 
 4. Kiosk Mode - F11
 
