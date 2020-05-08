@@ -2,6 +2,8 @@ Alle Softwaresysteme für die Entwicklung stehen sowohl für Linux als auch für
 
 ## Backend
 
+Das Icecreaminventory-Backend ist ein SPRING-Projekt. 
+
 1. Java installieren. 
 
     Aktuell wird OpenJDK 11 für Entwicklung und Betrieb verwendet. Die aktuelle Version ist für das modulare JDK 11 eingerichtet, oder neuer. Neu eingerichtete Raspi-Systeme haben als Standard aber auch ein aktuelleres OpenJDK 11 installiert. 
