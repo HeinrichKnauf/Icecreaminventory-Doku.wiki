@@ -115,9 +115,19 @@ PCSCD muss auf jeden Fall installiert werden:
 ### 6. Kopieren der Icecreminventory-Software
 
 /home/pi: h2ice.mv.db, h2ice.trace.db, Desktop
+
 /root: Icecreaminventory*.jar, run*.sh, static, h2.server.properties
 
 
+### 7. Image für weitere Installationen sichern
+
+Falls das Gesamtsystem zur Zufriedenheit Funktioniert!
+
+Das Image kann von der **nicht** gemounteten SD Karte (Im beispiel: /dev/sdd) unter Linux gezogen werden:
+
+    dd if=/dev/sdd of=/home/meinname/meinraspitopf/RaspiIcecream16GB-20200504.img bs=4MB
+
+Danach lässt sich das Image, wie oben beschrieben, auf weiter Speicherkarten aufspielen.
 
 ## Nicht empfohlene Methode: Klonen einer Speicherkarte direkt auf dem Raspi
 
