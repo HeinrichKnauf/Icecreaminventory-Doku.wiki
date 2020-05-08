@@ -66,7 +66,7 @@ Das Frontend verwendet Angular und Typescript. Als Entwicklungsumgebung bietet s
 
 3. @Isyfact Komponenten installieren
 
-    Das Frontend verwendet einzelne Komponenten aus Isyfact (isy-widgets). Der Inhalt des ZIP-Archivs wird ins Home-Verzeichnis nach ~\@Isyfact entpackt.
+    Das Frontend verwendet einzelne Komponenten aus Isyfact (ng-isy-widgets). Der Inhalt des ZIP-Archivs wird ins Home-Verzeichnis nach ~/@isyfact entpackt.
 
 4. Compilieren und starten einfach mit ng serve im Verzeichnis
 
