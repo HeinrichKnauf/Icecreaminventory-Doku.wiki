@@ -8,6 +8,10 @@ Alle Softwaresysteme für die Entwicklung stehen sowohl für Linux als auch für
 
     Ältere Versionen des Icecream-Inventory-Backend-Pakets sind nicht dafür konfiguriert, mit einem modularen JDK wie OpenJDK 11 zu bauen. Hierfür wird als JDK jdk-8u172-linux-x64 benötigt. Die .tar.gz Datei ist auf Anfrage verfügbar. Auf dem Produktiv-Raspi ist ebenfalls nur ein JDK 8 installiert. 
 
+    Prüfen, ob das Java-Home Verzeichnis vorhanden ist:
+
+        echo $JAVA_HOME
+        --> /usr/lib/jvm/java-11-openjdk-amd64
 
 2. Entwicklungssystem installieren
 
@@ -18,7 +22,7 @@ Alle Softwaresysteme für die Entwicklung stehen sowohl für Linux als auch für
 
 3. Backend Software installieren
 
-    Die Software wird in Github bereitgestellt. icecreaminventory-backend-master.tar entpacken, empfohlenes Ziellaufwerk unter Linux:
+    Die Software wird in Github bereitgestellt. `git clone <Github-Link>` verwenden. Empfohlenes Ziellaufwerk unter Linux:
 
         ~/icecreaminventory-backend-master
 
@@ -35,24 +39,46 @@ Alle Softwaresysteme für die Entwicklung stehen sowohl für Linux als auch für
 6. Browserzugriff
 
     localhost:8090
- 
+
+7. Optional: Spring Boot CLI intallieren
+
+    Falls man Spring über die Kommandozeile nutzen will.
+
+8. Betrieb hinter einer Firewall - Fehler beim Build im Zussamenhang mit "Parent POM"
+
+    In diesem Fall kann Eclipse nicht auf externe Libraries zugreifen. Diese können dann aus dem Archiv m2.zip, das wir separat vorhalten, nachinstalliert werden, und zwar nach
+
+        ~/.m2/repository
+
 ## Frontend
+
+Das Frontend verwendet Angular und Typescript. Als Entwicklungsumgebung bietet sich Visual Studio Code an. Das node.js Plugin hierzu ist zu empfehlen.
 
 1. Angular CLI installieren (https://angular.io/guide/setup-local) 
 
-2. icecreaminventory-frontend-master.tar entpacken und ins Verzeichnis wechseln
+2. Frontend Software installieren
+
+    Die Software wird in Github bereitgestellt. `git clone <Github-Link>` verwenden. Empfohlenes Ziellaufwerk unter Linux:
+
+        ~/icecreaminventory-backend-master
+
 
 3. Compilieren und starten einfach mit ng serve im Verzeichnis
 
-a. Auch hier treten beim Bauen Fehler auf, was meine ich vor allem an den genutzten Versionen von 
-Angular und den verschiedenen Komponenten lag. Ich meine, ich habe ein update auf das gesamte 
-Projekt gemacht, aber genau weiß ich es leider nicht mehr, war ein bisschen rumprobieren und wir 
-können das gerne telefonisch machen, wenn du an diesem Punkt bist.
+    Dieses Verfahren ist während der Entwicklung des Frontend empfehlenswert. Mit dem Browser kann man dann über den Port 4200 auf das Icecreaminventory zugreifen: `localhost:4200`. Ansonsten wird das folgende Verfahren verwendet:
 
-4. Wenn es erfolgreich gestartet ist, dann im Browser http://localhost:4200/ aufrufen und du siehst 
-die Eiskasse. 
+4. Softwarepaket für Spring, Backend und Raspi erzeugen
 
-5. Als Editor habe ich Visual Studio code installiert und nutze hier zusätzlich einige Angular plugins. 
-Da können wir dann bei Bedarf mal schauen.
+    Das Softwarepaket für das Raspi wird auf dem Entwicklungsrechner über die Konsole erzeugt:
 
- 
+        `cd ~/icecreaminventory-fontend-master/`
+
+        `ng build --prod --aot=false`
+
+    Danach befinden sich alle Dateien, die für das Raspi benötigt werden, im Untervezeichnis `./dist`. 
+
+    **Für die Installation auf dem Raspi:** Diese Dateien werden mit Administratorrechten ins Verzeichnis `/root/static/` des Speichermediums (SD-Karte) kopiert, das für das Raspi vorgesehen ist.
+
+    **Für die Installation auf einem Entwicklungsrechner:** Auf einem Entwicklugsrechner werden diese Dateien in das Verzeichnis /static des Backend-Softwarepakets von Hand kopiert, z.B. nach ~/icecreaminventory-backend-master/static.
+
+    Das Icecreaminventory-backend bringt einen Tomcat-Server mit, der diese Website präsentiert. Mit dem Browser kann man dann über den Port 4200 auf das Icecreaminventory zugreifen: `localhost:4200`. Dadurch ist keine weitere Frontend-Konfiguration oder kein spezieller Softwarestart für das Frontend auf dem Raspi nötig, insbesondere **kein `ng serve`!**
