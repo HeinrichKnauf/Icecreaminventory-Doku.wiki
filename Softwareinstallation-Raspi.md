@@ -4,11 +4,11 @@ Einrichtung einer neuen SD-Karte für das Icecream-Inventory
 
 ## Bevorzugte Methode: Kopieren eines vorgefertigten Image auf eine leere SD Karte
 
-Der Vorteil hierbei ist, dass diese Methode sich durchführen lässt, ohne dass das Raspi dazu einen Internetzugang benötigt. Außerdem ist sie am schnellsten. Das Raspi benötigt keinen Inernenzugang. Es erhält in einem Schritt eine funktionierende und vollständige Installation.
+Der Vorteil hierbei ist, dass diese Methode sich durchführen lässt, ohne dass das Raspi dazu einen Internetzugang benötigt. Außerdem ist sie am schnellsten. Das Raspi benötigt keinen Internetzugang. Es erhält in einem Schritt eine funktionierende und vollständige Installation.
 
 Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschrieben!
 
-1. Formatieren einer SD-Karte von mind. 8 GB, mit FAT32, über die gesamte Größe
+1. Einlegen einer SD-Karte von mind. 8 GB. Vorheriges Formatieren, z.B. mit FAT32, über die gesamte Größe
 2. Mit lsblk das Laufwerk lokalisieren (in diesem Beispiel: /dev/sdd)
 
         NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
@@ -37,7 +37,7 @@ Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschri
 
 6. Raspi mit der neuen Speicherkarte starten
 
-     Wenn das Raspi das Dateisystem nicht automatisch so konfiguriert, dass das Dateisystem den gesamten Speicherplatz     der Karte nutzt (insbesondere die zweite, ext4-Partition), dann in der Raspbi-Shell mit Root-Rechten 
+     Wenn das Raspi das Dateisystem nicht automatisch so konfiguriert, dass das Dateisystem den gesamten Speicherplatz     der Karte nutzt (die zweite, ext4-Partition), dann in der Raspbi-Shell mit Root-Rechten 
 
         raspi-config --exand-rootfs 
 
@@ -46,10 +46,11 @@ Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschri
 
 ### Hinweise zur Erzeugung von Image-Dateien:
 
-Benennungskonvention für Image-Dateien: 8GBRaspiIcecream-20200504.img
+Benennungskonvention für Image-Dateien: RaspiIcecream8GB-20200504.img
 
-* 8GB: Das Image passt auf eine SD-Karte mit 8 GB oder mehr Speicherkapazität.
+* Raspi: Es handelt sich um ein Image für ein Raspi
 * Icecream: Das Image enthält die Komplette Icecreaminventory-Software (nicht nur Raspbian)
+* 8GB: Das Image passt auf eine SD-Karte mit 8 GB oder mehr Speicherkapazität.
 * 20200504: Das Datum des Softwarestands, Format YYYYMMDD
 
 
@@ -113,8 +114,8 @@ PCSCD muss auf jeden Fall installiert werden:
 
 ### 6. Kopieren der Icecreminventory-Software
 
-/home/pi: h2.ice.mv.db, h2ice.mv.de, Desktop
-/root: Icecreaminventory*.jar, run*.sh, static, LCD-Show, h2server
+/home/pi: h2ice.mv.db, h2ice.trace.db, Desktop
+/root: Icecreaminventory*.jar, run*.sh, static, h2.server.properties
 
 
 
