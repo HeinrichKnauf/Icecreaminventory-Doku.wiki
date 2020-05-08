@@ -8,7 +8,7 @@ Der Vorteil hierbei ist, dass diese Methode sich durchführen lässt, ohne dass 
 
 Durch die Installation werden alle bestehenden Daten auf der SD-Karte überschrieben!
 
-1. Einlegen einer SD-Karte von mind. 8 GB. Vorheriges Formatieren, z.B. mit FAT32, über die gesamte Größe
+1. Einlegen einer SD-Karte von mind. 8 GB. Vorheriges Formatieren, z.B. mit FAT32, über die gesamte Größe ist nicht nötig.
 2. Mit lsblk das Laufwerk lokalisieren (in diesem Beispiel: /dev/sdd)
 
         NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
