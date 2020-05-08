@@ -76,9 +76,8 @@ Das Frontend verwendet Angular und Typescript. Als Entwicklungsumgebung bietet s
 
     Das Softwarepaket für das Raspi wird auf dem Entwicklungsrechner über die Konsole erzeugt:
 
-        `cd ~/icecreaminventory-fontend-master/`
-
-        `ng build --prod --aot=false`
+        cd ~/icecreaminventory-fontend-master/
+        ng build --prod --aot=false
 
     Danach befinden sich alle Dateien, die für das Raspi benötigt werden, im Untervezeichnis `./dist`. 
 
