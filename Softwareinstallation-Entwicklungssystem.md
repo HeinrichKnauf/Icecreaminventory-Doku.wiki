@@ -1,22 +1,41 @@
+Alle Softwaresysteme für die Entwicklung stehen sowohl für Linux als auch für Windows zur Verfügung. Dadurch ist die Entwicklung prinzipiell auf beiden Betreibssystemen möglich. Alle Angaben in diesem Text beziehen sich aber auf Linux. Das Hostsystem Raspbian leitet sich von Debian ab. 
+
 ## Backend
 
-1. Java installieren. Ich habe java-11, ich weiß nicht, ob und wie es mit einer anderen Version läuft.
+1. Java installieren. 
 
-2. Eclipse (oder Programm deiner Wahl) installieren
+    Aktuell wird OpenJDK 11 für Entwicklung und Betrieb verwendet. Die aktuelle Version ist für das modulare JDK 11 eingerichtet, oder neuer. Neu eingerichtete Raspi-Systeme haben als Standard aber auch ein aktuelleres OpenJDK 11 installiert. 
 
-3. icecreaminventory-backend-master.tar entpacken und in Eclipse als Projekt hinzufügen.
+    Ältere Versionen des Icecream-Inventory-Backend-Pakets sind nicht dafür konfiguriert, mit einem modularen JDK wie OpenJDK 11 zu bauen. Hierfür wird als JDK jdk-8u172-linux-x64 benötigt. Die .tar.gz Datei ist auf Anfrage verfügbar. Auf dem Produktiv-Raspi ist ebenfalls nur ein JDK 8 installiert. 
 
-4. Bauen: Beim Bauen treten Fehler auf, weil bei dir kein Smardcard Reader angeschlossen ist. Hierfür 
-kannst du einiges im Code auskommentieren, ich habe dir als Beispiel meine UserService.java 
-(src/main/java/de.bund.bva.icecreaminventory.service) angehangen. Hier ist z.B. in addUser() und 
-updateUser() einiges auskommentiert. Aber ich meine, es wären noch mehr Fehler aufgetreten, ich hatte 
-mich einfach an den auftretenden Fehlermeldungen entlang gehangelt.
 
-5. Starten als Java Application, Main Class ist 
-de.bund.bva.icecreaminventory.application.Application.
+2. Entwicklungssystem installieren
 
+    Das Icecreaminventory-Backend ist ein SPRING-Project. Als Entwicklungssystem kommen in Frage
+
+    * Eclipse mit Spring Plugin
+    * Spring Tools Suite 4
+
+3. Backend Software installieren
+
+    Die Software wird in Github bereitgestellt. icecreaminventory-backend-master.tar entpacken, empfohlenes Ziellaufwerk unter Linux:
+
+        ~/icecreaminventory-backend-master
+
+     und in Eclipse bzw. STS als Projekt hinzufügen.
+
+4. Bauen 
+
+    Wenn beim Bauen fehler auftreten im Sinne fehlender javax.smartcardio Pakete, sollte überprüft werden, ob das passende JDK und die passende Projekteinstellung verwendet wird: Für OpenJDK 11 muss JDK jdk-8u172-linux-x64 installiert sein.
+
+5. Starten als Java Application 
+
+    Main Class ist de.bund.bva.icecreaminventory.application.Application.
+
+6. Browserzugriff
+
+    localhost:8090
  
-
 ## Frontend
 
 1. Angular CLI installieren (https://angular.io/guide/setup-local) 
