@@ -64,12 +64,15 @@ Das Frontend verwendet Angular und Typescript. Als Entwicklungsumgebung bietet s
 
         ~/icecreaminventory-backend-master
 
+3. @Isyfact Komponenten installieren
 
-3. Compilieren und starten einfach mit ng serve im Verzeichnis
+    Das Frontend verwendet einzelne Komponenten aus Isyfact (isy-widgets). Der Inhalt des ZIP-Archivs wird ins Home-Verzeichnis nach ~\@Isyfact entpackt.
+
+4. Compilieren und starten einfach mit ng serve im Verzeichnis
 
     Dieses Verfahren ist während der Entwicklung des Frontend empfehlenswert. Mit dem Browser kann man dann über den Port 4200 auf das Icecreaminventory zugreifen: `localhost:4200`. Ansonsten wird das folgende Verfahren verwendet:
 
-4. Softwarepaket für Spring, Backend und Raspi erzeugen
+5. Softwarepaket für Spring, Backend und Raspi erzeugen
 
     Das Softwarepaket für das Raspi wird auf dem Entwicklungsrechner über die Konsole erzeugt:
 
